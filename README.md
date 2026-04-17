@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hey there 👋
 
-<!--
-**abdoubenexe/abdoubenexe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Abdellah** , a Software & Web Developer based in Morocco.
 
-Here are some ideas to get you started:
+I focus on backend systems, software architecture, and object-oriented design, working primarily with Java, C++,  and PHP,. I'm expanding my stack toward full-stack development with React and Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Beyond code, I work on advanced network engineering , configuring routing protocols like OSPF and analyzing traffic. Everything I build follows clean, MVC-based architecture from the ground up.
+
+---
+
+### Tools & Tech
+
+- **Languages** : Java, C++, PHP, Assembly 8086
+- **Frameworks** : Spring Boot, JEE, React
+- **Dev Tools** :   IntelliJ IDEA, Eclipse, VS Code, Git
+- **Networking** : Cisco Packet Tracer, VMware
+
+---
+
+### What I'm Building
+
+- 🚀 Currently developing a collaborative employee portal for CHU Fès — Spring Boot REST API + React frontend
+
+---
+
+### A Bit About Me
+
+- 🏗️ I build robust, scalable systems with a focus on clean architecture and logical structure
+- 🌐 Passionate about both network engineering and software , both sides of the stack matter
+- 🔧 Interested in system performance and how things work under the hood
+- 🎮 Big fan of high-performance gaming 
+- 📂 This profile hosts my core projects, networking scripts, and works-in-progress
