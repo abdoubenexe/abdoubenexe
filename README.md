@@ -2,7 +2,7 @@
 
 I'm **Abdellah** , a Software & Web Developer based in Morocco.
 
-I focus on backend systems, software architecture, and object-oriented design, working primarily with Java, C++,  and PHP,. I'm expanding my stack toward full-stack development with React and Spring Boot.
+I focus on backend systems, software architecture, and object-oriented design, working primarily with Java, C++,  and PHP,. I'm expanding my stack toward full-stack development with Angular and Spring Boot.
 
 Beyond code, I work on advanced network engineering , configuring routing protocols like OSPF and analyzing traffic. Everything I build follows clean, MVC-based architecture from the ground up.
 
@@ -11,7 +11,7 @@ Beyond code, I work on advanced network engineering , configuring routing protoc
 ### Tools & Tech
 
 - **Languages** : Java, C++, PHP, Assembly 8086
-- **Frameworks** : Spring Boot, JEE, React
+- **Frameworks** : Spring Boot, JEE, Angular
 - **Dev Tools** :   IntelliJ IDEA, Eclipse, VS Code, Git
 - **Networking** : Cisco Packet Tracer, VMware
 
@@ -19,7 +19,7 @@ Beyond code, I work on advanced network engineering , configuring routing protoc
 
 ### What I'm Building
 
-- 🚀 Currently developing a collaborative employee portal for CHU Fès — Spring Boot REST API + React frontend
+- 🚀 Developed and deployed a full-stack collaborative portal for CHU Hassan II Fès — Spring Boot REST API + Anuglar frontend
 
 ---
 
